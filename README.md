@@ -1,4 +1,4 @@
-# SecureChat — CS4203 P2
+# SecureChat
 
 A command-line end-to-end encrypted messaging system implementing the Signal protocol
 stack: X3DH key agreement, Double Ratchet encryption, and Ed25519 message signing,
